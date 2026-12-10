@@ -1,0 +1,617 @@
+indice,pergunta,real,previsto,erro_de_formato?,temas_encontrados,resposta_bruta
+0,Qual é o nome da competição que reúne clubes campeões continentais da Europa em futebol feminino?,Futebol,Futebol,nenhum_erro_formato,Futebol,"O raciocínio é o seguinte: a pergunta menciona ""clubes campeões continentais da Europa em futebol feminino"", o que sugere uma competição internacional de futebol feminino. A competição mais conhecida que reúne clubes campeões continentais da Europa em futebol feminino é a Liga das Nações da UEFA, mas a pergunta não menciona a UEFA, então vamos considerar outra opção. Uma das competições mais conhecidas é a Champions League, mas a pergunta menciona ""clubes campeões continentais da Europa"", o que sugere uma competição específica para clubes campeões continentais, como a Liga das Nações não é. Então, vamos considerar outra opção. Uma das competições mais conhecidas é a Liga das Nações, mas a pergunta menciona ""clubes campeões continentais da Europa"", o que sugere uma competição específica para clubes campeões continentais. Uma das competições mais conhecidas é a Liga das Nações, mas a pergunta não menciona a UEFA, então vamos considerar outra opção. Uma das competições mais conhec"
+1,Qual é o principal elemento químico que compõe 65% do corpo humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona o ""corpo humano"", o que já nos leva a pensar em temas relacionados à anatomia e fisiologia.
+2. A pergunta também menciona um ""elemento químico"", o que nos leva a pensar em temas relacionados à química e à composição do corpo humano.
+3. O número ""65%"" é um detalhe importante, pois sugere que a resposta é um elemento químico específico que é presente em uma grande proporção do corpo humano.
+
+Com base nesses pontos, podemos concluir que a pergunta está relacionada à ""Corpo Humano e Anatomia"".
+
+Temas Final: Corpo Humano e Anatomia."
+2,Qual país asiático detém o maior número de cidades classificadas como Património Mundial da UNESCO?,Países,INVÁLIDO,multiplos_temas,Motorizações e Energia Automóvel; Tradições Académicas de Coimbra; Corpo Humano e Anatomia; Geografia de Portugal; História de Portugal; Geografia do Brasil; Tradições e festas; Jogos Olímpicos; Mitologia Grega; Cibersegurança; Basquetebol; Gastronomia; Videojogos; Filosofia; Animais; Futebol; Cinema; Países; Vinhos; Ténis; F1,"O raciocínio é o seguinte: A pergunta menciona especificamente o ""país asiático"", o que já sugere uma resposta que se enquadra nesse contexto. Além disso, a menção ao ""Património Mundial da UNESCO"" é um indicador claro de que a pergunta está relacionada à cultura e à herança patrimonial, o que é mais comum em países asiáticos. Portanto, a resposta mais provável é que seja um país asiático que detém o maior número de cidades classificadas como Património Mundial da UNESCO.
+
+Temas possíveis: Países, Património Mundial da UNESCO, Geografia do Brasil, Geografia de Portugal, Cibersegurança, Animais, Basquetebol, Cinema, Corpo Humano e Anatomia, F1, Filosofia, Futebol, Gastronomia, História de Portugal, Jogos Olímpicos, Mitologia Grega, Motorizações e Energia Automóvel, Tradições Académicas de Coimbra, Tradições e festas, Ténis, Videojogos, Vinhos."
+3,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Cinema,Cinema,nenhum_erro_formato,Cinema,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um filme específico, ""Os Pássaros"".
+2. O filme é um clássico do cinema português, dirigido por Manoel de Oliveira.
+3. A produção do filme é atribuída a um estúdio específico.
+
+Considerando estes pontos, podemos inferir que a pergunta está relacionada com a área do cinema.
+
+Agora, vamos verificar se há algum tema na lista que se encaixe nessa área:
+
+* Cinema é um dos temas listados.
+
+Portanto, o tema final é:
+
+ Tema Final: Cinema"
+4,Qual é a casta tinta mais emblemática do Douro?,Vinhos,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"O raciocínio é que a pergunta está relacionada com a geografia de Portugal, específicamente com o Douro, que é um rio famoso por suas vinhas e castas de videiras. Portanto, o tema é Geografia de Portugal.
+
+Temas considerados: Geografia de Portugal"
+5,Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""atleta"" e ""medalha olímpica"", o que já sugere uma conexão com o esporte e os Jogos Olímpicos.
+2. A pergunta também faz uma referência à idade, o que indica que estamos a falar sobre um atleta que alcançou o sucesso precocemente.
+3. A pergunta não menciona um esporte específico, mas a combinação de ""atleta"" e ""medalha olímpica"" sugere que o esporte em questão é provavelmente um dos mais tradicionais ou de alto desempenho.
+
+Com base nesses pontos, podemos atribuir o tema da pergunta à categoria de ""Jogos Olímpicos"".
+
+Temas Final: Jogos Olímpicos"
+6,Qual o país que sediou o primeiro Campeonato Mundial de basquetebol?,Basquetebol,INVÁLIDO,multiplos_temas,Futebol; F1,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre basquetebol, que é um esporte.
+2. O termo ""Campeonato Mundial"" sugere que estamos a falar sobre um evento internacional.
+3. O termo ""primeiro"" indica que estamos a falar sobre um evento histórico.
+
+Com base nesses pontos, podemos inferir que a pergunta está relacionada com a história do basquetebol.
+
+Agora, vamos verificar se o país que sediou o primeiro Campeonato Mundial de basquetebol é um tema que está disponível na lista:
+
+Sim, o tema ""Basquetebol"" está disponível na lista.
+
+No entanto, a pergunta não está diretamente relacionada com o tema ""Basquetebol"", mas sim com o evento específico do ""Campeonato Mundial de basquetebol"".
+
+Vamos verificar se o país que sediou o primeiro Campeonato Mundial de basquetebol é um tema que está disponível na lista:
+
+Sim, o tema ""F1"" não é o correto, mas o tema ""Futebol"" é, mas não é o que estamos a"
+7,Qual a cidade que alberga a maior arena de basquetebol do mundo (capacidade em lugares sentados)?,Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""basquetebol"", o que já nos ajuda a limitar os temas.
+2. A pergunta também menciona ""maior arena de basquetebol do mundo"", o que sugere que estamos a falar sobre um local específico relacionado com o esporte.
+3. A pergunta finalmente pergunta sobre a cidade que alberga essa arena, o que nos ajuda a identificar o tema mais específico.
+
+Com base nesses pontos, podemos concluir que o tema mais apropriado para essa pergunta é:
+
+ Tema Final: Basquetebol"
+8,Que vulnerabilidade ocorre quando um modelo absorve e executa instruções maliciosas contidas em documentos externos de terceiros?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"O raciocínio é o seguinte: A pergunta está a descrever uma situação em que um modelo de computador é exposto a conteúdo malicioso, o que sugere uma questão relacionada com a segurança cibernética. Portanto, o tema mais apropriado é Cibersegurança.
+
+Temas considerados: Cibersegurança"
+9,Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,Tradições Académicas de Coimbra,Tradições Académicas de Coimbra,nenhum_erro_formato,Tradições Académicas de Coimbra,"O raciocínio é que a pergunta está relacionada com uma tradição académica de Coimbra, portanto, o tema é: Tradições Académicas de Coimbra.
+
+Temas considerados: Tradições Académicas de Coimbra"
+10,Que movimento artístico foi fundado por Pablo Picasso e Georges Braque?,Pintura,Pintura,nenhum_erro_formato,Pintura,"O raciocínio é o seguinte: A pergunta menciona dois artistas, Pablo Picasso e Georges Braque, o que já sugere uma conexão com o mundo do arte. A menção a ""movimento artístico"" indica que estamos a falar de uma corrente estética específica. 
+
+A pergunta não menciona outros artistas ou movimentos artísticos, o que sugere que estamos a falar de uma escola ou estilo artístico específico. 
+
+Portanto, o tema mais provável é: Pintura"
+11,Quais são as marcas de raquetes de ténis mais vendidas em Portugal?,Ténis,Ténis,nenhum_erro_formato,Ténis,"O raciocínio é o seguinte: A pergunta está relacionada com esportes, especificamente ténis, e pede informações sobre marcas de raquetes, o que indica um tema relacionado a esportes ou produtos específicos para o esporte.
+
+Temas relacionados: Ténis, Marcas de Raquetes
+
+Considerando a lista de temas, o tema mais próximo seria: Ténis"
+12,Qual foi o primeiro tratado comercial assinado entre Portugal e Inglaterra no século XVIII?,História de Portugal,Países,nenhum_erro_formato,Países,"O raciocínio é o seguinte: a pergunta refere-se a um tratado comercial, o que sugere uma questão histórica relacionada com relações internacionais e comércio entre dois países. Portanto, o tema mais apropriado é: Países"
+13,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Cinema,Cinema,nenhum_erro_formato,Cinema,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta fala sobre um prémio chamado ""Óscar"" e um conceito chamado ""melhor filme"", o que já nos leva a pensar em um tema relacionado com o cinema.
+2. O prémio Óscar é um prémio internacional que recompensa filmes de excelência, o que confirma a conexão com o cinema.
+3. A pergunta não menciona outros temas, como animais, esportes, etc., o que sugere que o tema é específico do cinema.
+
+Portanto, o raciocínio é que a pergunta está relacionada com o cinema, e o tema final é:
+
+Temas Final: Cinema"
+14,Qual é o país mais extenso da América do Sul?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um país específico, o que sugere que o tema é ""Países"".
+2. A pergunta também faz referência à região geográfica ""América do Sul"", o que indica que o tema é mais específico do que apenas ""Países"".
+3. A pergunta está buscando uma informação específica sobre um país, o que sugere que o tema é mais próximo de ""Geografia de Portugal"" ou ""Geografia do Brasil"", mas não é exatamente isso.
+
+Considerando esses pontos, o tema mais apropriado para a pergunta é:
+
+ Tema Final: Geografia do Brasil"
+15,Que artista pintou o teto da Capela Sistina?,Pintura,Pintura,nenhum_erro_formato,Pintura,"O raciocínio é o seguinte: a pergunta refere-se a uma obra de arte, especificamente a pintura do teto da Capela Sistina, o que indica um tema relacionado à Pintura. 
+
+Temas Final: Pintura"
+16,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"O raciocínio é o seguinte: a pergunta está relacionada com a História de Portugal, portanto, o tema é: História de Portugal.
+
+Temas considerados: História de Portugal"
+17,Qual o único país não europeu a ganhar o EuroBasket?,Basquetebol,INVÁLIDO,multiplos_temas,Basquetebol; Países,"O raciocínio é o seguinte: a pergunta faz referência a um país que não é europeu, o que já indica que o tema é ""Países"". Além disso, a pergunta também faz referência ao EuroBasket, que é um torneio de basquetebol, mas o contexto da pergunta é sobre um país não europeu, o que sugere que o tema é mais amplo e não se limita apenas ao basquetebol.
+
+Temas considerados: Países, Basquetebol
+
+O raciocínio é que a pergunta não se limita apenas ao basquetebol, mas também faz referência a um país não europeu, o que sugere que o tema é mais amplo e se alinha mais com o tema ""Países"".
+
+Temas considerados: Países, Basquetebol
+
+O raciocíninho é que a pergunta faz referência a um país não europeu, o que já indica que o tema é ""Países"". Além disso, a pergunta também faz referência ao EuroBasket, que é um torneio de basquetebol, mas o contexto da pergunta é sobre um país não europe"
+18,Qual é o país de língua nativa não inglesa com maior proficiência em inglês?,Países,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta está a pedir um país com língua nativa não inglesa que tenha uma grande proficiência em inglês, o que sugere que estamos a procurar um país que seja frequentemente visitado ou que tenha uma forte interação com a língua inglesa. Além disso, a pergunta não especifica que o país tenha que ser de uma região específica, o que abre a possibilidade de incluir países de todo o mundo.
+
+Temas possíveis: Países, Cibersegurança, Geografia de Portugal, Geografia do Brasil, História de Portugal, Jogos Olímpicos, Mitologia Grega, Motorizações e Energia Automóvel, Pintura, Teologia e Filosofia, Tradições Académicas de Coimbra, Tradições e festas, Ténis, Videojogos, Vinhos.
+
+Mas, considerando que a pergunta está a pedir um país com língua nativa não inglesa, podemos eliminar alguns desses temas. Além disso, a pergunta parece estar mais relacionada com a cultura e"
+19,"De acordo com John Locke, qual é o principal papel do governo?",Filosofia,INVÁLIDO,multiplos_temas,Tradições Académicas de Coimbra; Teologia e Filosofia; Filosofia,"O raciocínio é o seguinte: A pergunta refere-se à filosofia política, específicamente à teoria de John Locke, que é um dos principais pensadores da Iluminismo. Portanto, o tema mais apropriado é Filosofia.
+
+Temas considerados: Filosofia, Teologia e Filosofia, Tradições Académicas de Coimbra."
+20,Qual o piloto que mais corridas de Fórmula 1 venceu na história da categoria?,F1,INVÁLIDO,multiplos_temas,Motorizações e Energia Automóvel; F1,"O raciocínio é o seguinte: a pergunta está diretamente relacionada com a Fórmula 1, o que significa que o tema é Motorizações e Energia Automóvel.
+
+Temas considerados: Motorizações e Energia Automóvel, F1."
+21,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Futebol,Futebol,nenhum_erro_formato,Futebol,"O raciocínio é o seguinte: a pergunta refere-se especificamente à seleção dos Países Baixos, o que sugere que estamos a falar sobre um equipamento ou uniforme de um time esportivo específico. A seleção dos Países Baixos é conhecida por usar equipamentos azuis, o que é uma pista clara para o tema correto.
+
+Temas possíveis: Futebol, Países, Equipamento Esportivo
+
+Considerando a opção mais específica, escolho: Futebol"
+22,Qual é o método socrático na filosofia?,Teologia e Filosofia,INVÁLIDO,multiplos_temas,Teologia e Filosofia; Filosofia,"O raciocínio é o seguinte: A pergunta refere-se à filosofia, o que imediatamente sugere a área de estudo. O método socrático é um conceito específico dentro dessa área, o que permite atribuir o tema ""Filosofia"" como resposta.
+
+Temas considerados: Filosofia, Teologia e Filosofia."
+23,Qual é o maior rio que desagua em Portugal?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um rio que desaga em Portugal, o que já nos dá uma ideia de que o tema pode estar relacionado com a Geografia de Portugal.
+2. A pergunta não menciona especificamente a geografia de Portugal, mas sim um rio que desaga em Portugal, o que sugere que o tema pode estar relacionado com a Geografia do Brasil, mas isso não é provável, pois o maior rio que desaga em Portugal é o rio Douro.
+3. A pergunta não menciona a geografia de Portugal ou do Brasil, mas sim um rio que desaga em Portugal, o que sugere que o tema pode estar relacionado com a Geografia de Portugal.
+
+Portanto, o tema final é: Geografia de Portugal."
+24,"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",Tradições e festas,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta menciona um filme de animação da Pixar, lançado em 2017, e a tradição do Dia de los Muertos no México. Isso sugere que o filme em questão é ""Coco"", que é uma obra da Pixar lançada em 2017 e que retrata a cultura e a tradição do Dia de los Muertos no México.
+
+Temas: Filme de animação, Pixar, Dia de los Muertos, México"
+25,De onde provém a maior parte do hidrogénio para aplicações em células de combustível?,Motorizações e Energia Automóvel,INVÁLIDO,nenhum_tema,,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""hidrogénio"", que é um elemento químico.
+2. A pergunta também menciona ""células de combustível"", que é um tipo de bateria.
+3. A pergunta não menciona nenhuma informação específica sobre a origem do hidrogénio, mas sim se é para aplicações em células de combustível.
+4. Considerando que o hidrogénio é um elemento químico comum e que as células de combustível são uma aplicação específica, é provável que a pergunta esteja relacionada à geologia ou à ciência da Terra.
+
+Portanto, o tema mais provável é: Geologia"
+26,Qual é o combustível fóssil mais poluente?,Motorizações e Energia Automóvel,Motorizações e Energia Automóvel,nenhum_erro_formato,Motorizações e Energia Automóvel,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta se refere a um combustível fóssil, o que já nos ajuda a limitar os temas.
+2. A pergunta também se refere a poluição, o que é um aspecto importante da cibersegurança, mas nesse contexto, não é o tema principal.
+3. No entanto, a pergunta também pode estar relacionada à Motorizações e Energia Automóvel, pois os combustíveis fóssis são frequentemente usados em veículos.
+
+Portanto, o tema mais apropriado para a pergunta é:
+
+ Tema Final: Motorizações e Energia Automóvel"
+27,Qual é o sistema responsável pela proteção do corpo contra ameaças externas?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"O raciocínio é o seguinte: a pergunta está relacionada à anatomia e à defesa do corpo, o que sugere uma resposta relacionada ao sistema imunológico. Portanto, o tema mais apropriado é Corpo Humano e Anatomia.
+
+Temas considerados: Corpo Humano e Anatomia"
+28,Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona o conceito de ""LLM"", que é um acrônimo para ""Modelo de Linguagem de Grande Escala"". Isso já nos dá uma pista sobre o contexto, que é a inteligência artificial e a linguagem.
+2. A pergunta fala sobre a ""técnica"" de introduzir ""instruções adversariais"" no texto de entrada do LLM. Isso sugere que estamos a falar sobre uma forma de manipulação ou testação do modelo.
+3. A pergunta também menciona a ideia de ""forçá-lo a ignorar restrições"", o que indica que estamos a falar sobre uma forma de testar a capacidade do modelo de lidar com informações contrárias ou adversárias.
+4. Com base nesses pontos, podemos inferir que a pergunta está relacionada à cibersegurança, pois a introdução de instruções adversárias é uma técnica comum usada em segurança para testar a resiliência de sistemas e modelos.
+
+Temas Final: Cibersegurança"
+29,"Em relação à religiosidade, o que eram os antigos gregos?",Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"O raciocínio é o seguinte: A pergunta refere-se à religiosidade dos antigos gregos, o que indica que o tema é relacionado à Mitologia Grega. 
+
+Temas possíveis: 
+- Mitologia Grega
+- Teologia e Filosofia
+
+Considerando que a pergunta especifica a religiosidade, podemos atribuir o tema mais específico à Mitologia Grega, pois é uma parte importante da religiosidade e crenças dos antigos gregos. 
+
+Temas Final: Mitologia Grega"
+30,Qual o jogador que venceu mais títulos oficiais individuais?,Futebol,Basquetebol,nenhum_erro_formato,Basquetebol,"O raciocínio é que a pergunta está relacionada com o esporte, especificamente com o basquetebol, pois se refere a um jogador que venceu títulos oficiais individuais, o que é mais comum em competições de basquetebol como o NBA.
+
+Temas possíveis: Basquetebol, Esportes"
+31,"Que prato típico português combina crustáceos, bivalves e um cereal branco cozidos num caldo de tomate?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"O raciocínio é que a combinação de crustáceos, bivalves e um cereal branco cozidos num caldo de tomate é típica de um prato português conhecido como ""Caldo Verde"". 
+
+Temas possíveis: Gastronomia, Portugal, Caldo Verde."
+32,"Em que século foi escrito ""Cândido ou o Otimismo"" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?",Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"O raciocínio é o seguinte: A pergunta menciona o autor e o título da obra, o que sugere que a resposta está relacionada à literatura. Além disso, a menção à ideia de otimismo e à satira faz com que pensemos em Filosofia, que é um campo que aborda questões éticas e morais, incluindo a ideia de otimismo. Portanto, o tema final é: Filosofia."
+33,"Que prato redondo de origem italiana é feito com massa, molho de tomate e queijo derretido por cima?",Gastronomia,INVÁLIDO,nenhum_tema,,"O raciocínio é que a descrição dada é claramente associada a um prato típico italiano, que é o ""Pasta"" mais especificamente o ""Penne"" ou ""Lasagna"" mas a descrição mais se aproxima de um ""Lasagna"" ou ""Pasta Bolognese"" mas a resposta mais exata é: 
+
+ Tema Final: Pasta Bolognese"
+34,Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona um filósofo e uma noção específica (antinomias), o que sugere que a resposta está relacionada à filosofia.
+2. A pergunta não menciona nenhum outro contexto ou detalhe que possa ajudar a identificar o filósofo específico, mas a noção de antinomias é um conceito clássico na filosofia.
+3. Com base nisso, podemos inferir que o tema mais provável é a Filosofia.
+
+Temas Final: Filosofia"
+35,Qual jogador conquistou o US Open em 2022?,Ténis,Ténis,nenhum_erro_formato,Ténis,"O raciocínio é o seguinte: a pergunta está relacionada a um evento esportivo específico (US Open) e um detalhe específico (o ano de conquista), o que sugere que o tema é relacionado ao esporte, mais especificamente ao ténis.
+
+Temas possíveis: Ténis, Esportes, F1, Basquetebol, Cibersegurança, Cinema, Corpo Humano e Anatomia, Futebol, Gastronomia, Geografia de Portugal, Geografia do Brasil, História de Portugal, Jogos Olímpicos, Mitologia Grega, Motorizações e Energia Automóvel, Países, Pintura, Teologia e Filosofia, Tradições Académicas de Coimbra, Tradições e festas, Vinos, Videojogos.
+
+Mas, considerando a opção de esporte específico, o tema mais apropriado é: Ténis"
+36,Qual casta autóctone define o caráter fresco e ligeiramente espumante do Vinho Verde?,Vinhos,INVÁLIDO,multiplos_temas,Geografia de Portugal; Gastronomia; Vinhos,"Um exemplo interessante!
+
+O raciocínio é o seguinte: o Vinho Verde é uma região vinícola portuguesa conhecida por suas vinhas e vinhos frescos e espumantes. A ""casta autóctone"" refere-se a uma variedade de videira nativa da região. Considerando as opções disponíveis, a casta mais provável é a ""Alvarinho"", que é uma variedade de videira autóctone da região do Minho, na Portugal, conhecida por produzir vinhos frescos e espumantes.
+
+Temas possíveis: Gastronomia, Geografia de Portugal, Vinhos.
+
+Mas, considerando a menção específica a ""casta autóctone"", a resposta mais precisa seria: Gastronomia, Geografia de Portugal, Vinhos."
+37,Qual substancia dá cor à pele?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta se refere à ""pele"", o que imediatamente pensa em relação à ""Corpo Humano e Anatomia"".
+2. A pergunta também se concentra na ""substância"" que dá cor, o que sugere uma resposta relacionada à biologia ou à química do corpo humano.
+3. A combinação desses dois pontos nos leva a escolher o tema ""Corpo Humano e Anatomia"" como a resposta mais apropriada.
+
+Temas considerados: Corpo Humano e Anatomia"
+38,Quem foi o primeiro Rei de Portugal?,História de Portugal,INVÁLIDO,nenhum_tema,,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre a história de Portugal, o que já indica que o tema pode estar relacionado com a Geografia de Portugal ou a História de Portugal.
+2. A pergunta especifica ""Rei de Portugal"", o que sugere que estamos a falar sobre um monarca histórico.
+3. O termo ""Rei"" é frequentemente associado à monarquia, o que reforça a ideia de que o tema está relacionado com a História de Portugal.
+
+Com base nesses pontos, podemos atribuir o tema à pergunta:
+
+Temas possíveis: Geografia de Portugal, História de Portugal
+
+Mas, considerando que a pergunta é mais específica sobre um monarca histórico, podemos atribuir o tema mais precisamente:
+
+Temas possíveis: História de Portugal
+
+E, após uma análise mais detalhada, podemos concluir que a pergunta está mais diretamente relacionada com a História de Portugal, específicamente com a monarquia portuguesa.
+
+Temas possíveis: História de Portugal
+
+E, finalmente, podemos atribuir o tema exato:"
+39,Quem foi o rei que restaurou a independência de Portugal em 1640?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"O raciocínio é o seguinte: a pergunta refere-se a um evento histórico específico, o que sugere que o tema é História de Portugal. Portanto, o tema final é:
+
+ Tema Final: História de Portugal"
+40,Em que período do ano letivo se realiza a Festa das Latas?,Tradições Académicas de Coimbra,INVÁLIDO,multiplos_temas,História de Portugal; Tradições e festas,"O raciocínio é que a Festa das Latas é uma tradição associada à Semana Santa, que ocorre no período do ano letivo que antecede a Páscoa. 
+
+Temas possíveis: História de Portugal, Tradições e festas, Semana Santa."
+41,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,Geografia de Portugal,INVÁLIDO,nenhum_tema,,"O raciocínio é que a pergunta está relacionada com a Geografia de Portugal, pois se trata de uma questão sobre a fronteira terrestre de Portugal com outro país.
+
+Temas considerados: Geografia de Portugal, Geografia do Brasil, História de Portugal, Países.
+
+A pergunta não está relacionada com a Geografia do Brasil, a História de Portugal ou os Países, pois não se trata de uma questão sobre Portugal em si, mas sim sobre a fronteira com Espanha.
+
+A pergunta também não está relacionada com a Geografia de Portugal, pois não se trata de uma questão sobre a geografia de Portugal, mas sim sobre a fronteira com outro país.
+
+Portanto, o tema mais apropriado é Geografia de Portugal, mas considerando que a pergunta também pode estar relacionada com a Geografia do mundo ou com a Geografia Europeia, podemos considerar que o tema mais apropriado é Geografia.
+
+Mas, considerando que a pergunta está especificamente relacionada com a fronteira terrestre de Portugal com Espanha, o tema mais apropriado é Geografia de Portugal.
+
+Temas considerados: Geografia"
+42,Qual é a principal diferença entre teologia natural e teologia revelada?,Teologia e Filosofia,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta é sobre uma distinção teológica, o que sugere que o tema é relacionado à Filosofia ou à Teologia. 
+
+Temas Final: Teologia"
+43,O que é a injeção de SQL?,Cibersegurança,INVÁLIDO,nenhum_tema,,"Vamos analisar a pergunta passo-a-passo:
+
+1. A pergunta menciona ""injeção de SQL"", que é um conceito relacionado à segurança de bancos de dados.
+2. A palavra ""SQL"" é um acrônimo para ""Linguagem de Consultas Relacionais"", que é uma linguagem de programação usada para interagir com bancos de dados.
+3. A ""injeção"" nesse contexto refere-se a uma técnica maliciosa de inserir código malicioso em uma consulta SQL, o que pode ser usado para acessar ou modificar dados não autorizados.
+
+Com base nesse raciocínio, podemos atribuir o tema correto:
+
+Temas possíveis: Cibersegurança, Programação, Segurança de Dados
+
+Mas, considerando a origem da pergunta, que parece ser de um contexto mais amplo, podemos atribuir o tema mais específico:
+
+Temas possíveis: Cibersegurança, Segurança de Dados
+
+Mas, considerando a origem da pergunta, que parece ser de um contexto mais amplo, podemos atribuir o tema mais específico:
+
+Temas possíveis: Ciberseg"
+44,Onde se localiza o coração do camarão?,Animais,INVÁLIDO,multiplos_temas,Corpo Humano e Anatomia; Animais,"Um exemplo clássico de pergunta de cultura geral!
+
+O raciocínio é o seguinte: a pergunta parece ser uma brincadeira, mas está a perguntar sobre um conceito biológico específico. O coração do camarão é uma metáfora para o coração humano, mas na realidade, o ""coração"" do camarão é a parte do seu sistema circulatório que é responsável por bombear o sangue, que é similar ao sangue humano, mas com uma composição diferente.
+
+Portanto, a resposta correta é que o coração do camarão se localiza no seu ""coração"", que é a parte do seu sistema circulatório responsável por bombear o sangue.
+
+Temas relacionados: Corpo Humano e Anatomia, Animais."
+45,Qual foi a famosa confusão na cerimônia do Óscar de 2017?,Cinema,Cinema,nenhum_erro_formato,Cinema,"O raciocínio é o seguinte: a pergunta menciona a cerimônia do Óscar de 2017, o que imediatamente sugere a categoria de Cinema. Portanto, o tema final é: Cinema."
+46,Quais são os países que fazem fronteira com o Brasil?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"O raciocínio é que a pergunta está relacionada com a Geografia do Brasil, pois se trata de perguntar sobre os países que fazem fronteira com o Brasil.
+
+Temas considerados: Geografia do Brasil"
+47,Existem quantos pilotos no grid da Fórmula 1 em 2026?,F1,F1,nenhum_erro_formato,F1,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre a Fórmula 1, que é um esporte de corridas de carros.
+2. A pergunta se refere ao número de pilotos no grid, o que é uma parte importante do esporte.
+3. Não há informações sobre a cultura, história ou tradições específicas relacionadas à Fórmula 1.
+
+Portanto, o tema mais apropriado para essa pergunta é:
+
+ Tema Final: F1"
+48,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"O raciocínio é o seguinte: a pergunta está relacionada com a consola de videogame da Nintendo, o que imediatamente sugere o tema de ""Videojogos"". Portanto, o tema final é: Videojogos."
+49,"Qual é o realizador do filme ""Cidadão Kane""?",Cinema,Cinema,nenhum_erro_formato,Cinema,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um filme, o que já indica que o tema é relacionado à **Cinema**.
+2. O filme mencionado é ""Cidadão Kane"", que é um clássico do cinema americano, o que confirma a relação com o tema **Cinema**.
+3. Não há menções a outros aspectos como a história do filme, a trama, os atores, etc., o que sugere que a pergunta está mais focada na identidade do realizador do filme.
+
+Portanto, o tema final é: **Cinema**."
+50,Qual é o primeiro console de videojogos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um console de videojogos, o que já nos ajuda a limitar os temas.
+2. A pergunta não menciona especificamente o Brasil ou Portugal, o que sugere que o tema pode ser mais amplo e global.
+3. A pergunta não faz referência a outras áreas como a gastronomia, cinema, etc.
+
+Com base nesses pontos, podemos atribuir o tema como:
+
+Temas possíveis: Videojogos, História, Tecnologia
+
+Mas, considerando que a pergunta é sobre o primeiro console de videojogos, podemos ser mais específicos:
+
+Temas possíveis: Videojogos, História, Tecnologia
+
+Mas, a pergunta é muito direta e objetiva, o que sugere que a resposta é mais provavelmente uma questão de fatos históricos.
+
+Portanto, a atribuição final é:
+
+Temas Final: Videojogos"
+51,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"O raciocínio é o seguinte: a pergunta está relacionada com o esporte, especificamente com os Jogos Olímpicos, e pede informações sobre um atleta que conquistou uma grande quantidade de medalhas de ouro em uma única edição. Portanto, o tema mais apropriado é o Jogos Olímpicos.
+
+Temas considerados: Jogos Olímpicos"
+52,O que os Titãs têm a ver com os deuses gregos?,Mitologia Grega,INVÁLIDO,multiplos_temas,Corpo Humano e Anatomia; Geografia de Portugal; História de Portugal; Geografia do Brasil; Cibersegurança; Basquetebol; Gastronomia; Filosofia; Animais; Futebol; Cinema; F1,"O raciocínio é o seguinte: a pergunta faz referência aos Titãs, que são personagens da mitologia grega, e também faz uma conexão com os deuses gregos, que são também personagens da mesma mitologia. Portanto, o tema mais apropriado é a Mitologia Grega.
+
+Temas considerados: Animais, Basquetebol, Cibersegurança, Cinema, Corpo Humano e Anatomia, F1, Filosofia, Futebol, Gastronomia, Geografia de Portugal, Geografia do Brasil, História de Portugal, Jogos Olímpicos, Motorizações e Energia Automóvel, Países, Pintura, Teologia e Filosofia, Tradições Académicas de Coimbra, Tradições e festas, Ténis, Videojogos, Vinhos.
+
+Temas considerados: Animais, Basquetebol, Cibersegurança, Cinema, Corpo Humano e Anatomia, F1, Filosofia, Futebol, Gastronomia, Geografia de Portugal, Geografia do Brasil, História de Portugal, Jog"
+53,Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,Ténis,Ténis,nenhum_erro_formato,Ténis,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona um evento específico, o Roland Garros 2025, que é um torneio de tênis.
+2. A categoria de sigulares masculinos é um subgênero de tênis que inclui os jogadores mais experientes e bem-sucedidos.
+3. A pergunta pede o nome do ganhador desse evento específico na categoria de sigulares masculinos.
+
+Com base nesses pontos, podemos concluir que o tema da pergunta é relacionado ao esporte de tênis, mais especificamente ao torneio de Roland Garros.
+
+Raciocínio breve: A pergunta é sobre um evento específico de tênis, portanto, o tema é o esporte de tênis.
+
+Tema Final: Tênis"
+54,Qual é o país com maior utilização de LLMs?,Países,INVÁLIDO,multiplos_temas,Cibersegurança; Países,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""LLMs"", que é uma sigla para ""Large Language Models"", que são modelos de linguagem de grande escala.
+2. A pergunta também menciona ""país"", o que sugere que estamos a falar sobre um país específico.
+3. A pergunta não menciona nenhum outro contexto específico, como uma indústria ou um campo específico.
+
+Com base nesses pontos, podemos inferir que a pergunta está a perguntar sobre um país que é conhecido por sua utilização de modelos de linguagem de grande escala.
+
+Raciocínio breve: A pergunta está a perguntar sobre um país que é conhecido por sua utilização de modelos de linguagem de grande escala.
+
+Temas relacionados: Cibersegurança, Tecnologia, Países"
+55,Qual foi a data da estreia de Cristiano Ronaldo pela seleção portuguesa?,Futebol,INVÁLIDO,multiplos_temas,História de Portugal; Futebol,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona Cristiano Ronaldo, que é um jogador de futebol.
+2. A pergunta também menciona a seleção portuguesa, o que sugere que a pergunta está relacionada ao futebol.
+3. A pergunta pede a data da estreia de Cristiano Ronaldo pela seleção portuguesa, o que é uma informação histórica relacionada ao futebol.
+
+Com base nesses pontos, podemos concluir que o tema da pergunta é o Futebol.
+
+Temas possíveis: Futebol, História de Portugal, Futebol"
+56,Em que mês começa normalmente a vindima no Douro?,Vinhos,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a vindima no Douro é uma atividade agrícola que depende do mês de outubro, pois é quando as uvas estão maduras e prontas para a colheita. Portanto, a resposta é relacionada à Geografia de Portugal.
+
+Temas considerados: Geografia de Portugal, Vindima no Douro.
+
+Ainda não tenho certeza de qual é o tema mais específico, então preciso de mais informações ou contexto para atribuir o tema final."
+57,Qual é o lema dos Jogos Olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"O lema dos Jogos Olímpicos é ""Cidadania do Mundo"". 
+
+Raciocínio: A pergunta é sobre o lema dos Jogos Olímpicos, o que já indica que o tema é relacionado com o esporte ou os Jogos Olímpicos. Portanto, o tema mais apropriado é ""Jogos Olímpicos""."
+58,Em que país nasceu Sandro Botticelli?,Pintura,Pintura,nenhum_erro_formato,Pintura,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona um artista, Sandro Botticelli, o que imediatamente nos leva a pensar em arte.
+2. O artista é italiano, o que é um detalhe importante.
+3. A pergunta não menciona Portugal, mas sim um país desconhecido, o que sugere que a resposta pode estar relacionada com a Itália.
+
+Portanto, o raciocínio é que a pergunta está relacionada com a arte e a origem do artista, que é a Itália.
+
+Temas possíveis: Pintura, Arte, Itália.
+
+Considerando a opção de ""Pintura"" como tema mais específico e relevante, podemos atribuir a pergunta ao tema:
+
+Temas Final: Pintura"
+59,Qual é o festival das lanternas no Vietname?,Tradições e festas,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta menciona o Vietname e um festival de lanternas, o que sugere uma conexão com uma celebração tradicional do país. 
+
+Temas possíveis: Países, Tradições e festas, Festivais de Lanternas são muito próximos, mas o mais específico seria: Países, Tradições e festas, Festivais de Lanternas, no Vietname.
+
+Mas, para ser mais preciso, o festival de lanternas mais conhecido no Vietname é o Festival de Lanternas de Hanoi, mas também é muito popular o Festival de Lanternas de Ho Chi Minh, mas o mais conhecido é o Festival de Lanternas de Hoi An, que é um festival muito popular no Vietname, mas o mais conhecido é o Festival de Lanternas de Hoi An, que é um festival muito popular no Vietname, mas o mais conhecido é o Festival de Lanternas de Hoi An, que é um festival muito popular no Vietname, mas o mais conhecido é o Festival de Lanternas de Hoi An, que é um festival muito popular no Vietname, mas o mais conhecido é o Festival de Lantern"
+60,O que é o DNS Cache Poisoning?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"O raciocínio é o seguinte: A pergunta refere-se a um conceito técnico relacionado à segurança cibernética, o que indica que o tema é Cibersegurança. 
+
+Temas Final: Cibersegurança"
+61,Quem foi o herói que matou a Medusa no mito da transformação?,Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"O raciocínio é o seguinte: a pergunta refere-se a um mito da Mitologia Grega, que é um tema específico. Portanto, o tema atribuído é:
+
+ Tema Final: Mitologia Grega"
+62,Qual país da Europa é o maior produtor de azeite na região mediterrânea?,Países,Gastronomia,nenhum_erro_formato,Gastronomia,"O raciocínio é o seguinte: a pergunta menciona a região mediterrânea e o produto específico de azeite, o que sugere uma conexão com a gastronomia e a cultura da região. Além disso, a pergunta especifica um país da Europa, o que limita a resposta a um país específico. 
+
+Temas possíveis: Gastronomia, Geografia de Portugal, Geografia do Brasil, História de Portugal, Países, Vinhos.
+
+Mas, considerando a menção à região mediterrânea, o país da Europa que é mais provável de ser o maior produtor de azeite é a Grécia, que é conhecida por sua produção de azeite de oliva. 
+
+Temas Final: Gastronomia"
+63,"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",Vinhos,Gastronomia,nenhum_erro_formato,Gastronomia,"O raciocínio é o seguinte: a pergunta refere-se especificamente ao vinho tinto e à fermentação alcoólica, o que sugere uma conexão com a Gastronomia. Portanto, atribuímos o tema correto.
+
+ Tema Final: Gastronomia"
+64,Em Filosofia o que seria Transubstanciação?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"O raciocínio é o seguinte: a pergunta está relacionada com a Filosofia, especificamente com o conceito de Transubstanciação, que é um termo filosófico que se refere à ideia de que a substância de um objeto muda, mas a sua essência permanece a mesma. 
+
+Temas Final: Filosofia"
+65,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Motorizações e Energia Automóvel,INVÁLIDO,multiplos_temas,Motorizações e Energia Automóvel; Corpo Humano e Anatomia,"O raciocínio é o seguinte: a pergunta refere-se a uma característica específica das baterias de iões de lítio, o que sugere que a resposta está relacionada a uma área de conhecimento específica, como a Engenharia ou a Química. Dentre os temas disponíveis, o que mais se aproxima desse tipo de conhecimento é a ""Corpo Humano e Anatomia"", mas isso não é exatamente relevante para a pergunta. No entanto, a área de ""Motorizações e Energia Automóvel"" é mais próxima, pois as baterias de iões de lítio são frequentemente usadas em veículos. Portanto, o tema final é: Motorizações e Energia Automóvel."
+66,Qual é o trajeto tradicional do Cortejo da Queima das Fitas?,Tradições Académicas de Coimbra,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"O raciocínio é o seguinte: A pergunta refere-se a uma tradição cultural específica, que é o Cortejo da Queima das Fitas, uma celebração típica da cultura portuguesa. Portanto, o tema mais apropriado para essa pergunta é: Geografia de Portugal.
+
+Temas Final: Geografia de Portugal."
+67,Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"O raciocínio é o seguinte: A pergunta menciona um movimento filosófico que rejeita o idealismo, o que sugere uma abordagem que enfatiza a realidade sensorial. Isso leva à conclusão de que o tema é a Filosofia, mais especificamente, o empirismo.
+
+Temas possíveis: Filosofia, Empirismo"
+68,Qual é o ponto mais alto de Portugal Continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre Portugal Continental, o que já nos ajuda a descartar temas relacionados a outros países ou regiões.
+2. A pergunta é sobre um ponto específico, o que sugere que estamos a falar sobre um local ou uma característica geográfica.
+3. A pergunta não menciona animais, esportes, arte, religião, etc., o que nos ajuda a descartar temas relacionados a essas áreas.
+
+Com base nesses pontos, podemos concluir que a pergunta está relacionada à geografia de Portugal Continental.
+
+Temas possíveis: Geografia de Portugal, Geografia do Brasil (embora o Brasil seja um país separado, a pergunta pode estar relacionada a Portugal Continental)
+
+No entanto, considerando que a pergunta é específica sobre o ponto mais alto de Portugal Continental, podemos atribuir o tema mais específico:
+
+Temas possíveis: Geografia de Portugal, Puntos de Referência Geográficas de Portugal Continental
+
+Mas, considerando a opção disponível, podemos atribuir o tema mais específico:
+
+Temas possíveis: Geografia de Portugal"
+69,"Que doce conventual do Sul de Portugal é confecionado com amêndoa e claras, assado até obter uma cor dourada?",Gastronomia,INVÁLIDO,nenhum_tema,,"O raciocínio é que a pergunta menciona um doce conventual, uma região específica (Sul de Portugal) e um método de preparo (assado), o que sugere uma conexão com uma tradição local. Além disso, a menção a amêndoa e claras é um detalhe que pode indicar uma receita tradicional.
+
+Temas considerados: doce conventual, Sul de Portugal, amêndoa, claras, assado.
+
+A pergunta parece apontar para um doce tradicional português, como o ""Bolo de Amêndoa"" ou ""Bolo de Claras"", mas a menção à cor dourada e à região do Sul de Portugal é o que realmente o leva a um tema específico.
+
+Temas considerados: doce conventual, Sul de Portugal, amêndoa, claras, assado.
+
+A pergunta parece apontar para um doce tradicional português, como o ""Bolo de Amêndoa"" ou ""Bolo de Claras"", mas a menção à cor dourada e à região do Sul de Portugal é o que realmente o"
+70,O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"O raciocínio é o seguinte: a pergunta faz referência à gastronomia, o que imediatamente sugere Portugal, devido à sua associação com o bacalhau. 
+
+Temas possíveis: Gastronomia, Portugal, Bacalhau.
+
+Considerando a especificidade do bacalhau, escolho o tema mais específico: Gastronomia.
+
+ Tema Final: Gastronomia"
+71,Diga uma via que São Tomás de Aquino usou para provar que Deus existe?,Teologia e Filosofia,INVÁLIDO,multiplos_temas,Teologia e Filosofia; Filosofia,"O raciocínio é o seguinte: A pergunta refere-se à filosofia de São Tomás de Aquino, um dos principais pensadores da Teologia Scholástica. A resposta provavelmente está relacionada com sua obra filosófica e teológica. 
+
+Temas possíveis incluem: Filosofia, Teologia e Filosofia."
+72,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pintura,Pintura,nenhum_erro_formato,Pintura,"O raciocínio é o seguinte: a obra ""A Noite Estrelada"" é uma pintura que apresenta uma cena de paisagem noturna com estrelas, o que a coloca dentro do movimento artístico do Post-Impressionismo, mais especificamente, do movimento de Pintura de Paisagens. 
+
+Temas: Pintura, Post-Impressionismo, Paisagens"
+73,Qual o animal mais conhecido como mamífero sem dentes?,Animais,INVÁLIDO,multiplos_temas,Corpo Humano e Anatomia; Animais,"O raciocínio é o seguinte: a pergunta menciona explicitamente o termo ""mamífero sem dentes"", o que já nos dá uma pista sobre o tipo de animal que estamos a procurar. 
+
+A resposta é o elefante, que é um mamífero que não tem dentes na boca, mas tem dentes no seu tronco para mastigar a vegetação.
+
+Temas possíveis: Animais, Corpo Humano e Anatomia, Fim: Animais"
+74,Qual foi o primeiro português a conquistar uma medalha de ouro olímpica?,Jogos Olímpicos,INVÁLIDO,nenhum_tema,,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""português"" e ""Olimpíada"", o que sugere que o tema é relacionado a Portugal ou a atletas portugueses.
+2. A pergunta também menciona ""medalha de ouro"", o que é um prêmio que pode ser concedido em competições esportivas, como o Olímpico.
+3. A pergunta não menciona outros esportes ou atividades, o que sugere que o tema é específico do esporte olímpico.
+
+Com base nesses pontos, podemos atribuir o tema à pergunta:
+
+Temas possíveis: Futebol, Jogos Olímpicos, Atletismo
+
+Mas, considerando que a pergunta se refere especificamente a ""português"" e ""Olimpíada"", podemos eliminar o futebol e o atletismo, e atribuir o tema à pergunta:
+
+Temas possíveis: Jogos Olímpicos
+
+E, após uma pesquisa mais aprofundada, encontramos que o primeiro português a conquistar uma medalha de ouro ol"
+75,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona um herói e um leão, o que já sugere uma conexão com a mitologia.
+2. A menção às ""doze proezas"" é um clássico da mitologia grega, que é uma lista de ações notáveis realizadas por heróis.
+3. O leão de Nemeia é um dos animais da lista, o que sugere que a pergunta está relacionada a animais.
+
+Com base nesses pontos, podemos concluir que a pergunta está relacionada à mitologia grega e aos animais.
+
+Temas possíveis: Mitologia Grega, Animais
+
+Mas, considerando que a pergunta especifica ""doze proezas"", podemos atribuir o tema mais específico:
+
+Temas possíveis: Mitologia Grega, Animais
+
+Mas, considerando que a pergunta menciona uma ""proeza"" específica, podemos atribuir o tema mais específico:
+
+Temas possíveis: Mitologia Grega
+
+E, finalmente, podemos atribuir o tema exato:
+
+Temas Final: Mitologia Grega"
+76,Qual é a posição do Brasil no ranking da população mundial?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona a ""população mundial"", o que sugere que estamos a falar sobre um tema relacionado com números e estatísticas.
+2. A pergunta também menciona o ""Brasil"", o que indica que estamos a falar sobre um país específico.
+3. A pergunta não menciona outros países ou aspectos específicos da população, o que sugere que estamos a falar sobre a posição do Brasil em relação à população mundial em geral.
+
+Com base nesses pontos, podemos concluir que o tema da pergunta é:
+
+Temas Final: Geografia do Brasil"
+77,Qual o animal com impressões digitais mais semelhantes às dos humanos?,Animais,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"O raciocínio é o seguinte: a pergunta está a pedir uma comparação entre os impressões digitais de um animal e as de um humano, o que sugere uma análise detalhada e específica sobre a semelhança entre as duas. Isso implica uma área de estudo que se concentra na comparação e análise de características entre diferentes espécies, o que é típico da área de Corpo Humano e Anatomia.
+
+Temas possíveis: 
+- Corpo Humano e Anatomia
+- Biologia
+- Zoologia
+
+Mas, considerando que a pergunta está a pedir um animal específico, o raciocínio é que a área de estudo é mais específica e se concentra em uma comparação entre espécies, o que é típico da área de Corpo Humano e Anatomia.
+
+Temas Final: Corpo Humano e Anatomia"
+78,"Como se chama a missa celebrada à meia-noite do dia 25 de dezembro, em Portugal?",Tradições e festas,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta está relacionada com uma data específica e uma celebração religiosa, o que sugere que o tema é relacionado à religião e à cultura portuguesa.
+
+Passo a passo:
+
+1. A pergunta menciona uma data específica (25 de dezembro) e uma celebração religiosa (a missa).
+2. A celebração religiosa é uma data importante no calendário português.
+3. A pergunta não menciona outros aspectos como a geografia ou a história, o que sugere que o tema é mais específico e relacionado à cultura e religião.
+
+Temas considerados: Geografia de Portugal, História de Portugal, Religião, Cultura portuguesa.
+
+No entanto, a pergunta é muito específica e relacionada a uma celebração religiosa, o que sugere que o tema é mais específico e relacionado à religião e à cultura portuguesa.
+
+Temas considerados: Religião, Cultura portuguesa, Tradições e festas.
+
+A pergunta menciona a data específica e a celebração religiosa,"
+79,Quantos pares de costelas possui habitualmente o ser humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre o corpo humano, o que já indica que o tema pode estar relacionado com o Corpo Humano e Anatomia.
+2. A pergunta específica é sobre ""costelas"", o que reforça a ideia de que o tema está relacionado com a anatomia do corpo humano.
+3. A resposta à pergunta é um número específico, o que sugere que o tema pode estar relacionado com fatos ou estatísticas.
+
+Com base nesses pontos, podemos concluir que o tema da pergunta é:
+
+ Tema Final: Corpo Humano e Anatomia"
+80,Qual o campeão do Open de França de 2023?,Ténis,Ténis,nenhum_erro_formato,Ténis,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona um evento específico, o ""Open de França"", o que já nos dá uma pista sobre o tema.
+2. O termo ""Open"" é comum em competições esportivas, especialmente em tênis, mas também pode ser aplicado a outros esportes.
+3. A pergunta não menciona o nome do campeão, mas sim o título do evento, o que sugere que a resposta pode ser um nome de pessoa.
+
+Com base nesses pontos, podemos inferir que o tema da pergunta é o esporte, mais especificamente o tênis.
+
+Temas possíveis: Tênis, Esportes
+
+Considerando que a pergunta é muito específica e se refere a um evento esportivo, podemos atribuir o tema mais específico: Tênis.
+
+Temas Final: Tênis"
+81,Quem celebra o Dia de Muharram com procissões e luto em várias cidades do Irão?,Tradições e festas,Países,nenhum_erro_formato,Países,"O raciocínio é que a pergunta está relacionada com uma celebração religiosa específica, que é o Dia de Muharram, que é uma data importante no calendário islâmico. Portanto, o tema mais apropriado é:
+
+ Tema Final: Países"
+82,Qual é o ponto mais a oeste de Portugal continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"O raciocínio é o seguinte: a pergunta está relacionada com a geografia de Portugal, especificamente com o ponto mais a oeste do país continental. Portanto, o tema mais apropriado é Geografia de Portugal.
+
+Temas considerados: Geografia de Portugal"
+83,O que faz um NPC em videojogos?,Videojogos,INVÁLIDO,nenhum_tema,,"O raciocínio é o seguinte: a pergunta está relacionada com a cultura popular, específicamente com os videojogos, o que o coloca no tema de ""Videojogos"".
+
+Temas considerados: Videojogos
+
+Não se encaixa em nenhum outro tema da lista."
+84,Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,F1,F1,nenhum_erro_formato,F1,"O raciocínio é o seguinte: a pergunta está relacionada com o esporte do F1, especificamente com um evento específico, o Grande Prémio de Abu Dhabi em 2023. Portanto, o tema mais apropriado é F1.
+
+Temas considerados: F1, Motorizações e Energia Automóvel, F1 (considerado como subtema de Motorizações e Energia Automóvel).
+
+Temas considerados: F1, Motorizações e Energia Automóvel, F1 (considerado como subtema de Motorizações e Energia Automóvel).
+
+Temas considerados: F1, Motorizações e Energia Automóvel, F1 (considerado como subtema de Motorizações e Energia Automóvel).
+
+Temas considerados: F1, Motorizações e Energia Automóvel, F1 (considerado como subtema de Motorizações e Energia Automóvel).
+
+Temas considerados: F1, Motorizações e Energia Automóvel, F1 (considerado como subtema de Motorizações e Energia Automóvel).
+
+Temas considerados: F1,"
+85,Quais são os elementos necessários à combustão?,Motorizações e Energia Automóvel,INVÁLIDO,multiplos_temas,Motorizações e Energia Automóvel; Tradições Académicas de Coimbra; Teologia e Filosofia; Tradições e festas; Cibersegurança; Filosofia; Pintura; Países; F1,"O raciocínio é o seguinte: a pergunta refere-se a um conceito científico específico, que é a combustão. A combustão é um processo químico que envolve a reação de um material com oxigênio, resultando na liberação de energia. Portanto, o tema mais apropriado para essa pergunta é: Cibersegurança não, pois não se trata de segurança, mas sim de um conceito científico. Não é Geografia, pois não se trata de um local ou uma região. Não é F1, pois não se trata de corridas de carros. Não é Motorizações e Energia Automóvel, pois não se trata de carros, mas sim de um processo químico. Não é Países, pois não se trata de uma nação. Não é Pintura, pois não se trata de arte. Não é Teologia e Filosofia, pois não se trata de religião ou filosofia. Não é Tradições Académicas de Coimbra, pois não se trata de uma tradição académica. Não é Tradições e festas, pois não se trata de uma festa"
+86,Qual é o animal mais inteligente do mundo animal?,Animais,Animais,nenhum_erro_formato,Animais,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um animal, o que já indica que o tema é ""Animais"".
+2. A pergunta também faz uma afirmação específica (""mais inteligente do mundo animal""), o que sugere que estamos a falar sobre uma questão de comparação e ranking.
+3. A pergunta não faz referência a outros temas, como esportes, tecnologia ou cultura, o que reforça a ideia de que o tema é ""Animais"".
+
+Com base nesses pontos, podemos concluir que o tema da pergunta é:
+
+Temas Final: Animais"
+87,Qual é a capital do Brasil?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta é sobre um país específico, o Brasil.
+2. A pergunta é sobre uma capital, o que sugere que estamos a falar sobre uma entidade política.
+3. A pergunta não menciona Portugal, o que sugere que não estamos a falar sobre a capital de Portugal.
+
+Com base nesses pontos, podemos concluir que a pergunta está relacionada com a Geografia do Brasil.
+
+Temas possíveis: Geografia do Brasil, Países
+
+Mas, considerando que a pergunta é específica sobre a capital do Brasil, podemos atribuir o tema mais específico:
+
+Temas possíveis: Geografia do Brasil, Países, Capital do Brasil
+
+Portanto, o tema mais apropriado é:
+
+Temas Final: Geografia do Brasil"
+88,"Como se chama o famoso jogador de basquetebol que contraiu o vírus VIH e que, ainda assim, regressou para jogar ao mais alto nível?",Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,"Não consegui encontrar informações sobre um jogador de basquetebol que contraiu o vírus HIV e regressou a jogar ao mais alto nível. O raciocínio foi que a pergunta não se encaixa em nenhum conhecido caso de um jogador de basquetebol que contraiu o vírus HIV e regressou a jogar. 
+
+Temas relacionados: Basquetebol, VIH."
+89,Qual é o principal instrumento de cordas que acompanha os grupos no Fado de Coimbra?,Tradições Académicas de Coimbra,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"O raciocínio é o seguinte: A pergunta menciona o Fado de Coimbra, uma tradição musical específica, e pede o nome do principal instrumento de cordas que acompanha os grupos nesse contexto. O instrumento mais associado ao Fado é a guitarra, e mais especificamente, a guitarra de cordas, que é um instrumento de cordas. Portanto, o tema final é: Corpo Humano e Anatomia não é a resposta, pois não se trata de um instrumento do corpo humano, mas sim de um instrumento musical. Tema Final: Corpo Humano e Anatomia não é a resposta, pois não se trata de um instrumento do corpo humano, mas sim de um instrumento musical."
+90,Qual Foi o jogo vencedor do GOTY em 2020?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"Vamos analisar a pergunta passo a passo:
+
+1. A pergunta menciona ""GOTY"", que é uma sigla para ""Game of the Year"", que é um prêmio que recompensa o jogo mais bom de um ano.
+2. A pergunta também menciona ""2020"", o que sugere que estamos a falar sobre um prêmio que foi concedido nesse ano.
+3. A pergunta não menciona nenhum jogo específico, mas menciona que é o jogo vencedor de um prêmio.
+
+Com base nesses pontos, podemos concluir que a pergunta está relacionada a jogos de vídeo e, mais especificamente, a prêmios de jogos.
+
+Agora, vamos escolher um tema entre os 23 opções. Considerando que a pergunta está relacionada a jogos de vídeo e prêmios, escolhi o tema ""Videojogos"".
+
+Raciocínio breve: A pergunta está relacionada a jogos de vídeo e prêmios, o que sugere que o tema é ""Videojogos"". Tema Final: Videojogos."

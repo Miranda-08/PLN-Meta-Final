@@ -1,0 +1,10 @@
+indice,pergunta,real,previsto,erro_de_formato?,temas_encontrados,resposta_bruta
+0,O que são  sacramentos?,Teologia e Filosofia,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,Teologia e Filosofia
+1,"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",Tradições e festas,Tradições e festas,nenhum_erro_formato,Tradições e festas,Tradições e festas
+2,Em que ano foi fundada a Warner Bros.?,Cinema,Cibersegurança,nenhum_erro_formato,Cibersegurança,"Cibersegurança (considerando que a informação sobre a fundação da WarnerMedia, empresa-mãe, é mais relevante para a pergunta, mas a pergunta pede especificamente sobre a Warner Bros. - a resposta mais próxima da lista fornecida seria Cibersegurança, dado que a informação sobre a fundação de empresas tecnológicas pode envolver questões de segurança da informação, embora não seja o tema mais direto. No entanto, considerando a lista, e a falta de um tema mais adequado, a Cibersegurança é a melhor aproximação, embora não seja perfeita.)
+
+Correção: A pergunta é sobre a fundação de uma empresa, o que não está na lista fornecida. No entanto, como a pergunta não se enquadra em nenhum dos 22 temas, e tendo em conta que a Cibersegurança é o tema mais próximo, e que a pergunta envolve informação sobre uma empresa, a Cibersegurança é a melhor aproximação possível, embora não seja a mais precisa.
+
+Para ser mais preciso, o tema mais adequado não está na lista. No entanto, seguindo as instruções, a Cibersegurança é a melhor aproximação possível."
+3,Qual é a região de Portugal Continental com maior precipitação média anual?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,Geografia de Portugal
+4,Em que a Medusa transformava as suas vítimas?,Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,Mitologia Grega

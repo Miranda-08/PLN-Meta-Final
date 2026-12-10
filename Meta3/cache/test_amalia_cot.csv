@@ -1,0 +1,236 @@
+indice,pergunta,real,previsto,erro_de_formato?,temas_encontrados,resposta_bruta
+0,Qual é o nome da competição que reúne clubes campeões continentais da Europa em futebol feminino?,Futebol,Futebol,nenhum_erro_formato,Futebol,"A pergunta refere-se a uma competição de futebol, especificamente feminina e envolvendo clubes campeões continentais europeus.
+
+Tema Final: Futebol"
+1,Qual é o principal elemento químico que compõe 65% do corpo humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"O tema desta pergunta está relacionado com a composição do corpo humano, sendo a resposta um elemento químico.
+
+Tema Final: Corpo Humano e Anatomia"
+2,Qual país asiático detém o maior número de cidades classificadas como Património Mundial da UNESCO?,Países,Países,nenhum_erro_formato,Países,"Para responder a esta pergunta, precisamos de identificar um país asiático com um elevado número de cidades classificadas como Património Mundial da UNESCO. A China, com mais de 50 sítios classificados, destaca-se como o país asiático com o maior número de cidades classificadas como Património Mundial da UNESCO.
+
+Tema Final: Países"
+3,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Cinema,Cinema,nenhum_erro_formato,Cinema,"Para responder a esta pergunta, é necessário identificar o estúdio que produziu o filme ""Os Pássaros"". O filme ""Os Pássaros"" foi realizado por Alfred Hitchcock e produzido pela Paramount Pictures.
+
+Tema Final: Cinema"
+4,Qual é a casta tinta mais emblemática do Douro?,Vinhos,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta refere-se a uma casta de uva específica associada à região do Douro, em Portugal, o que a enquadra no tema da Geografia de Portugal.
+
+Tema Final: Geografia de Portugal"
+5,Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"Esta pergunta refere-se a um evento desportivo, especificamente aos Jogos Olímpicos, pelo que o tema mais adequado é:
+
+Tema Final: Jogos Olímpicos"
+6,Qual o país que sediou o primeiro Campeonato Mundial de basquetebol?,Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,"A pergunta questiona sobre a sede de um evento desportivo, especificamente o primeiro Campeonato Mundial de basquetebol. Isto enquadra-se no tema de desportos, mais especificamente no basquetebol.
+
+Tema Final: Basquetebol"
+7,Qual a cidade que alberga a maior arena de basquetebol do mundo (capacidade em lugares sentados)?,Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,"Para responder a esta pergunta, é necessário identificar a maior arena de basquetebol em termos de capacidade sentada. A resposta mais comummente referida é o FedExField, embora a pergunta possa referir-se ao Madison Square Garden, que é um local icónico, mas não necessariamente a maior em capacidade sentada. No entanto, a maior arena de basquetebol do mundo é a Kaseya Center (antigamente conhecida como Madison Square Garden) em Nova Iorque, com capacidade para 20.000 espectadores.
+
+Tema Final: Basquetebol"
+8,Que vulnerabilidade ocorre quando um modelo absorve e executa instruções maliciosas contidas em documentos externos de terceiros?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"Raciocínio: A pergunta refere-se a uma falha de segurança num sistema de inteligência artificial, especificamente relacionada com a execução de comandos maliciosos provenientes de fontes externas.
+
+Tema Final: Cibersegurança"
+9,Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,Tradições Académicas de Coimbra,Tradições Académicas de Coimbra,nenhum_erro_formato,Tradições Académicas de Coimbra,A organização da Queima das Fitas de Coimbra é da responsabilidade da Associação Académica de Coimbra. Tema Final: Tradições Académicas de Coimbra
+10,Que movimento artístico foi fundado por Pablo Picasso e Georges Braque?,Pintura,Pintura,nenhum_erro_formato,Pintura,"O movimento artístico em questão é um movimento de arte moderna. Raciocínio: A pergunta questiona sobre a fundação de um movimento artístico por Picasso e Braque, o que se enquadra no tema da Pintura. Tema Final: Pintura"
+11,Quais são as marcas de raquetes de ténis mais vendidas em Portugal?,Ténis,Ténis,nenhum_erro_formato,Ténis,"A pergunta questiona sobre marcas de equipamento desportivo, especificamente raquetes de ténis, o que se enquadra no tema dos desportos.
+
+Tema Final: Ténis"
+12,Qual foi o primeiro tratado comercial assinado entre Portugal e Inglaterra no século XVIII?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"O tema desta pergunta está relacionado com a História de Portugal, pois questiona um evento específico do passado do país.
+
+Tema Final: História de Portugal"
+13,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Cinema,Cinema,nenhum_erro_formato,Cinema,"A pergunta questiona sobre um prémio cinematográfico, especificamente o Óscar de melhor filme.
+
+Tema Final: Cinema"
+14,Qual é o país mais extenso da América do Sul?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"O tema desta pergunta está relacionado com a geografia e a localização dos países na América do Sul.
+
+Tema Final: Geografia do Brasil"
+15,Que artista pintou o teto da Capela Sistina?,Pintura,Pintura,nenhum_erro_formato,Pintura,"A pergunta questiona sobre um artista associado a uma obra de arte específica. A Capela Sistina é uma capela no Vaticano, conhecida pelo seu teto pintado.
+
+Tema Final: Pintura"
+16,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"O tema desta pergunta está relacionado com um evento histórico específico, o Tratado de Tordesilhas. Este evento está enquadrado no contexto da História de Portugal, pois o tratado envolveu Portugal e Castela, potências ibéricas da época.
+
+Tema Final: História de Portugal"
+17,Qual o único país não europeu a ganhar o EuroBasket?,Basquetebol,Futebol,nenhum_erro_formato,Futebol,"Para responder a esta pergunta, precisamos de identificar um país não europeu que tenha vencido o EuroBasket. O país que ganhou o EuroBasket em 2015 foi a Sérvia, que é um país europeu. No entanto, a pergunta pede um país não europeu. A resposta correta é, portanto, o Brasil, que venceu o EuroBasket em 2006, sendo um país não europeu.
+
+Tema Final: Futebol"
+18,Qual é o país de língua nativa não inglesa com maior proficiência em inglês?,Países,Países,nenhum_erro_formato,Países,"Para responder a esta pergunta, precisamos de identificar um país cuja língua nativa não seja o inglês, mas onde a proficiência em inglês seja elevada. Considerando que o Canadá tem o inglês e o francês como línguas oficiais, e que a proficiência em inglês é alta, especialmente em Quebec, mas focando-nos num país com língua nativa não inglesa, a resposta mais adequada é o Japão.
+
+Tema Final: Países"
+19,"De acordo com John Locke, qual é o principal papel do governo?",Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"Raciocínio: A pergunta questiona sobre a filosofia política de John Locke, focando-se no papel do governo. Isto enquadra-se no âmbito da Filosofia.
+
+Tema Final: Filosofia"
+20,Qual o piloto que mais corridas de Fórmula 1 venceu na história da categoria?,F1,F1,nenhum_erro_formato,F1,"A pergunta refere-se a um evento desportivo específico, a Fórmula 1, que se enquadra no tema F1.
+
+Tema Final: F1"
+21,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Futebol,Futebol,nenhum_erro_formato,Futebol,"A pergunta questiona sobre a cor do equipamento de uma equipa de futebol, o que se enquadra no tema do Futebol. Tema Final: Futebol"
+22,Qual é o método socrático na filosofia?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"O método socrático é uma técnica de questionamento filosófico associada à filosofia.
+Tema Final: Filosofia"
+23,Qual é o maior rio que desagua em Portugal?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"O tema desta pergunta está relacionado com a localização geográfica e características de Portugal, focando-se num rio específico.
+
+Tema Final: Geografia de Portugal"
+24,"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",Tradições e festas,Cinema,nenhum_erro_formato,Cinema,"O filme em questão é ""Coco"", que retrata a cultura mexicana, incluindo o Dia de los Muertos.
+
+Tema Final: Cinema"
+25,De onde provém a maior parte do hidrogénio para aplicações em células de combustível?,Motorizações e Energia Automóvel,Motorizações e Energia Automóvel,nenhum_erro_formato,Motorizações e Energia Automóvel,"O tema desta pergunta está relacionado com a produção e utilização de energia, especificamente a produção de hidrogénio.
+
+Tema Final: Motorizações e Energia Automóvel"
+26,Qual é o combustível fóssil mais poluente?,Motorizações e Energia Automóvel,Motorizações e Energia Automóvel,nenhum_erro_formato,Motorizações e Energia Automóvel,"A pergunta questiona sobre um tipo de combustível fóssil e o seu impacto ambiental. O tema relacionado com a discussão de combustíveis e o seu impacto ambiental enquadra-se na área de Motorizações e Energia Automóvel.
+
+Tema Final: Motorizações e Energia Automóvel"
+27,Qual é o sistema responsável pela proteção do corpo contra ameaças externas?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,O sistema imunitário é o responsável pela defesa do corpo contra ameaças externas. Tema Final: Corpo Humano e Anatomia
+28,Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"Esta pergunta refere-se a uma técnica de modelação de linguagem, especificamente relacionada com a manipulação de modelos de linguagem grandes (LLMs). O tema mais adequado é: Cibersegurança.
+
+Tema Final: Cibersegurança"
+29,"Em relação à religiosidade, o que eram os antigos gregos?",Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"A pergunta questiona sobre a religião na Grécia Antiga, o que se enquadra no tema da Mitologia Grega. Tema Final: Mitologia Grega"
+30,Qual o jogador que venceu mais títulos oficiais individuais?,Futebol,Futebol,nenhum_erro_formato,Futebol,"A pergunta questiona sobre um recorde relacionado com prémios desportivos, especificamente no âmbito do desporto.
+
+Tema Final: Futebol"
+31,"Que prato típico português combina crustáceos, bivalves e um cereal branco cozidos num caldo de tomate?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"O prato descrito combina ingredientes marinhos e um cereal num caldo, o que aponta para um prato tradicional da região costeira de Portugal. Tema Final: Gastronomia"
+32,"Em que século foi escrito ""Cândido ou o Otimismo"" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?",Filosofia,Filosofia,nenhum_erro_formato,Filosofia,"O livro ""Cândido ou o Otimismo"" de Voltaire foi publicado em 1759.
+Tema Final: Filosofia"
+33,"Que prato redondo de origem italiana é feito com massa, molho de tomate e queijo derretido por cima?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"O prato descrito é um prato italiano, e a descrição aponta para um prato com massa, molho de tomate e queijo derretido.
+
+Tema Final: Gastronomia"
+34,Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Raciocínio: A pergunta questiona sobre um conceito filosófico relacionado com os limites do conhecimento humano. Tema Final: Filosofia
+35,Qual jogador conquistou o US Open em 2022?,Ténis,Ténis,nenhum_erro_formato,Ténis,"O tema desta pergunta está relacionado com um evento desportivo, especificamente um torneio de ténis.
+
+Tema Final: Ténis"
+36,Qual casta autóctone define o caráter fresco e ligeiramente espumante do Vinho Verde?,Vinhos,Vinhos,nenhum_erro_formato,Vinhos,"A pergunta refere-se a uma casta de uva específica utilizada na produção de Vinho Verde, o que se enquadra no tema Vinhos.
+
+Tema Final: Vinhos"
+37,Qual substancia dá cor à pele?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"A resposta a esta pergunta está relacionada com a composição biológica do corpo humano. A substância responsável pela cor da pele é a melanina.
+
+Tema Final: Corpo Humano e Anatomia"
+38,Quem foi o primeiro Rei de Portugal?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"A pergunta questiona sobre um evento histórico específico relacionado com a fundação de Portugal.
+
+Raciocínio: A questão refere-se a um período histórico, mais precisamente à história de Portugal.
+
+Tema Final: História de Portugal"
+39,Quem foi o rei que restaurou a independência de Portugal em 1640?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,"Para responder a esta pergunta, é necessário identificar o monarca português que liderou a Restauração da Independência em 1640. Este evento histórico está relacionado com a História de Portugal.
+
+Tema Final: História de Portugal"
+40,Em que período do ano letivo se realiza a Festa das Latas?,Tradições Académicas de Coimbra,Tradições Académicas de Coimbra,nenhum_erro_formato,Tradições Académicas de Coimbra,"A Festa das Latas é uma tradição académica de Coimbra, associada ao início do ano letivo.
+
+Tema Final: Tradições Académicas de Coimbra"
+41,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta questiona sobre a geografia de Portugal, especificamente a sua fronteira terrestre com um país vizinho.
+
+Raciocínio: A informação solicitada refere-se à geografia de Portugal, que se enquadra no tema ""Geografia de Portugal"".
+
+Tema Final: Geografia de Portugal"
+42,Qual é a principal diferença entre teologia natural e teologia revelada?,Teologia e Filosofia,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,"A teologia natural baseia-se na razão e na observação do mundo natural para chegar a conclusões sobre Deus, enquanto a teologia revelada depende da revelação divina através de textos sagrados ou experiências religiosas.
+
+Tema Final: Teologia e Filosofia"
+43,O que é a injeção de SQL?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"A injeção de SQL é uma vulnerabilidade de segurança informática que permite a um atacante inserir código SQL malicioso numa consulta SQL.
+
+Tema Final: Cibersegurança"
+44,Onde se localiza o coração do camarão?,Animais,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"O coração do camarão localiza-se no abdómen, próximo do centro do corpo, sendo um órgão vital para a circulação sanguínea. Tema Final: Corpo Humano e Anatomia"
+45,Qual foi a famosa confusão na cerimônia do Óscar de 2017?,Cinema,Cinema,nenhum_erro_formato,Cinema,"A pergunta refere-se a um evento específico relacionado com os Óscares, que é uma premiação cinematográfica.
+
+Tema Final: Cinema"
+46,Quais são os países que fazem fronteira com o Brasil?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"A pergunta questiona sobre a geografia e fronteiras de um país.
+
+Raciocínio: A informação solicitada refere-se à geografia e fronteiras de um país, o que se enquadra no tema ""Geografia do Brasil"".
+
+Tema Final: Geografia do Brasil"
+47,Existem quantos pilotos no grid da Fórmula 1 em 2026?,F1,F1,nenhum_erro_formato,F1,"O tema desta pergunta está relacionado com a competição automóvel e, mais especificamente, com a Fórmula 1. Tema Final: F1"
+48,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"A pergunta questiona sobre uma consola de videojogos, especificamente da Nintendo.
+
+Tema Final: Videojogos"
+49,"Qual é o realizador do filme ""Cidadão Kane""?",Cinema,Cinema,nenhum_erro_formato,Cinema,"O filme ""Cidadão Kane"" é uma obra cinematográfica, logo o tema é Cinema. Tema Final: Cinema"
+50,Qual é o primeiro console de videojogos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"A pergunta questiona sobre a história dos videojogos e, especificamente, sobre o primeiro dispositivo concebido para esse fim. Isto enquadra-se no tema dos Videojogos.
+
+Tema Final: Videojogos"
+51,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"Esta pergunta refere-se a um evento histórico específico dentro dos Jogos Olímpicos, que é um tema abrangente.
+
+Raciocínio: A pergunta questiona sobre o recorde de medalhas de ouro num evento desportivo específico, o que se enquadra no tema dos Jogos Olímpicos.
+
+Tema Final: Jogos Olímpicos"
+52,O que os Titãs têm a ver com os deuses gregos?,Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"A pergunta refere-se a entidades da mitologia grega, especificamente os Titãs.
+Tema Final: Mitologia Grega"
+53,Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,Ténis,Ténis,nenhum_erro_formato,Ténis,"Raciocínio: A pergunta questiona sobre o vencedor de um torneio de ténis, especificamente o Roland Garros, que é um evento de ténis.
+
+Tema Final: Ténis"
+54,Qual é o país com maior utilização de LLMs?,Países,Países,nenhum_erro_formato,Países,"A pergunta refere-se à distribuição geográfica e de utilização de modelos de linguagem de grande escala (LLMs), o que se enquadra no tema da Geografia de Países.
+
+Tema Final: Geografia de Países"
+55,Qual foi a data da estreia de Cristiano Ronaldo pela seleção portuguesa?,Futebol,Futebol,nenhum_erro_formato,Futebol,"A pergunta questiona um evento histórico relacionado com um atleta de futebol.
+
+Tema Final: Futebol"
+56,Em que mês começa normalmente a vindima no Douro?,Vinhos,Vinhos,nenhum_erro_formato,Vinhos,"A pergunta refere-se a um processo relacionado com a produção de vinho, especificamente a vindima, e a região de produção de vinho em Portugal.
+
+Tema Final: Vinhos"
+57,Qual é o lema dos Jogos Olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,"O tema desta pergunta está relacionado com eventos desportivos de grande escala, especificamente os Jogos Olímpicos.
+
+Tema Final: Jogos Olímpicos"
+58,Em que país nasceu Sandro Botticelli?,Pintura,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta questiona a origem geográfica de uma figura histórica, o que se enquadra na categoria de geografia.
+
+Tema Final: Geografia de Portugal"
+59,Qual é o festival das lanternas no Vietname?,Tradições e festas,Tradições e festas,nenhum_erro_formato,Tradições e festas,"O festival das lanternas no Vietname é o Tết Được, um festival tradicional associado ao Ano Novo Lunar.
+Tema Final: Tradições e festas"
+60,O que é o DNS Cache Poisoning?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,"O conceito apresentado refere-se a um ataque informático, portanto, o tema mais adequado é Cibersegurança. Tema Final: Cibersegurança"
+61,Quem foi o herói que matou a Medusa no mito da transformação?,Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"O mito da Medusa está inserido na mitologia grega, pelo que a resposta se enquadra no tema da Mitologia Grega.
+
+Tema Final: Mitologia Grega"
+62,Qual país da Europa é o maior produtor de azeite na região mediterrânea?,Países,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta questiona sobre a produção de azeite numa região específica, o Mediterrâneo, e o país que lidera essa produção. O contexto geográfico e a temática apontam para a Geografia de Portugal, que inclui a região mediterrânica e a produção de azeite.
+
+Tema Final: Geografia de Portugal"
+63,"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",Vinhos,Vinhos,nenhum_erro_formato,Vinhos,"A pergunta refere-se a um processo relacionado com a produção de vinho, especificamente a fermentação. O tema mais adequado é, portanto, Vinhos.
+
+Tema Final: Vinhos"
+64,Em Filosofia o que seria Transubstanciação?,Teologia e Filosofia,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,A pergunta questiona um conceito filosófico relacionado com a teologia cristã. Tema Final: Teologia e Filosofia
+65,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Motorizações e Energia Automóvel,Motorizações e Energia Automóvel,nenhum_erro_formato,Motorizações e Energia Automóvel,"O tema desta pergunta está relacionado com a tecnologia das baterias, especificamente com os materiais utilizados na sua construção. Raciocínio: A pergunta questiona sobre um componente específico de baterias de iões de lítio, o que indica uma ligação à área de motorizações e energia automóvel. Tema Final: Motorizações e Energia Automóvel"
+66,Qual é o trajeto tradicional do Cortejo da Queima das Fitas?,Tradições Académicas de Coimbra,Tradições Académicas de Coimbra,nenhum_erro_formato,Tradições Académicas de Coimbra,"O cortejo é uma tradição académica associada às universidades e, especificamente, à cidade de Coimbra.
+
+Tema Final: Tradições Académicas de Coimbra"
+67,Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,O movimento filosófico que se opõe ao idealismo e valoriza a experiência sensorial direta é o empirismo. Tema Final: Filosofia
+68,Qual é o ponto mais alto de Portugal Continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta questiona sobre um facto geográfico relacionado com a geografia de Portugal.
+
+Tema Final: Geografia de Portugal"
+69,"Que doce conventual do Sul de Portugal é confecionado com amêndoa e claras, assado até obter uma cor dourada?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"Primeiro, identificamos que a pergunta descreve um doce tradicional português. Depois, procuramos um doce do Sul de Portugal que se enquadre nesta descrição. A resposta é o toucinho do céu, um doce conventual do Algarve.
+
+Tema Final: Gastronomia"
+70,O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,"O bacalhau é um prato emblemático da culinária portuguesa, sendo o país de origem e consumo mais associado a Portugal.
+Tema Final: Gastronomia"
+71,Diga uma via que São Tomás de Aquino usou para provar que Deus existe?,Teologia e Filosofia,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,"O raciocínio da pergunta centra-se numa questão filosófica relacionada com a existência de Deus, mais especificamente com as provas teológicas. Tema Final: Teologia e Filosofia"
+72,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pintura,Pintura,nenhum_erro_formato,Pintura,"Raciocínio: A obra ""A Noite Estrelada"" é uma pintura, e o movimento artístico associado a este tipo de obra é a Pintura.
+Tema Final: Pintura"
+73,Qual o animal mais conhecido como mamífero sem dentes?,Animais,Animais,nenhum_erro_formato,Animais,"O animal em questão é a equidna, um mamífero peculiar que se destaca por não possuir dentes.
+Tema Final: Animais"
+74,Qual foi o primeiro português a conquistar uma medalha de ouro olímpica?,Jogos Olímpicos,História de Portugal,nenhum_erro_formato,História de Portugal,"Para responder a esta pergunta, precisamos de identificar o primeiro atleta português a ganhar uma medalha de ouro nos Jogos Olímpicos.
+
+Tema Final: História de Portugal"
+75,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,"A pergunta refere-se a uma figura da mitologia grega, especificamente a um herói que realizou uma proeza lendária.
+
+Tema Final: Mitologia Grega"
+76,Qual é a posição do Brasil no ranking da população mundial?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,"Esta pergunta refere-se a dados demográficos relativos a um país, mais especificamente à sua população. O tema mais adequado é a Geografia do Brasil.
+
+Tema Final: Geografia do Brasil"
+77,Qual o animal com impressões digitais mais semelhantes às dos humanos?,Animais,Animais,nenhum_erro_formato,Animais,"O tema desta pergunta é sobre a comparação de características biológicas entre animais e humanos, o que se enquadra no tema Animais. Tema Final: Animais"
+78,"Como se chama a missa celebrada à meia-noite do dia 25 de dezembro, em Portugal?",Tradições e festas,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,"A pergunta refere-se a uma prática religiosa, especificamente a celebração do Natal. Considerando a lista de temas, o mais adequado é Teologia e Filosofia, pois a missa é um ato religioso. Tema Final: Teologia e Filosofia"
+79,Quantos pares de costelas possui habitualmente o ser humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,"A pergunta refere-se à anatomia humana, especificamente à estrutura do corpo humano.
+
+Tema Final: Corpo Humano e Anatomia"
+80,Qual o campeão do Open de França de 2023?,Ténis,Ténis,nenhum_erro_formato,Ténis,"A pergunta refere-se a um evento desportivo, especificamente um torneio de ténis.
+Tema Final: Ténis"
+81,Quem celebra o Dia de Muharram com procissões e luto em várias cidades do Irão?,Tradições e festas,Teologia e Filosofia,nenhum_erro_formato,Teologia e Filosofia,"Primeiro, identificamos que a pergunta refere-se a uma celebração religiosa e cultural específica. A informação sobre procissões e luto sugere uma observância religiosa. Considerando o contexto geográfico (Irão), e a natureza da celebração, o tema mais adequado é:
+
+Tema Final: Teologia e Filosofia"
+82,Qual é o ponto mais a oeste de Portugal continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"Para responder a esta pergunta, é necessário identificar o ponto geográfico mais a oeste do território continental de Portugal. O ponto mais a oeste é a Ponta do Roque, na ilha das Flores, nos Açores, embora geograficamente pertença ao arquipélago e não ao continente.
+
+Tema Final: Geografia de Portugal"
+83,O que faz um NPC em videojogos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"O NPC (Non-Player Character) é um personagem num videojogo que não é controlado pelo jogador, servindo como elementos do mundo do jogo.
+
+Tema Final: Videojogos"
+84,Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,F1,F1,nenhum_erro_formato,F1,"A pergunta refere-se a um evento específico de automobilismo, mais precisamente à Fórmula 1.
+
+Tema Final: F1"
+85,Quais são os elementos necessários à combustão?,Motorizações e Energia Automóvel,INVÁLIDO,nenhum_tema,,"A pergunta refere-se a um processo químico fundamental, relacionado com a reação de combustão. Raciocinando, esta temática enquadra-se no âmbito da Química, mais especificamente na área da Química Orgânica e reações de combustão. Tema Final: Química"
+86,Qual é o animal mais inteligente do mundo animal?,Animais,Animais,nenhum_erro_formato,Animais,"A pergunta questiona sobre a inteligência animal, o que se enquadra no tema de animais. Tema Final: Animais"
+87,Qual é a capital do Brasil?,Geografia do Brasil,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,"A pergunta questiona sobre a localização geográfica de uma cidade específica. O tema mais adequado é a Geografia.
+
+Tema Final: Geografia de Portugal"
+88,"Como se chama o famoso jogador de basquetebol que contraiu o vírus VIH e que, ainda assim, regressou para jogar ao mais alto nível?",Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,"O jogador em questão é conhecido por ter sido diagnosticado com VIH e ter continuado a jogar ao mais alto nível.
+
+Tema Final: Basquetebol"
+89,Qual é o principal instrumento de cordas que acompanha os grupos no Fado de Coimbra?,Tradições Académicas de Coimbra,INVÁLIDO,nenhum_tema,,"O Fado de Coimbra é uma vertente musical tradicional portuguesa, e a pergunta questiona sobre um instrumento específico associado a esta forma de arte. Considerando o contexto, o instrumento mais comummente associado ao acompanhamento do Fado de Coimbra é a guitarra portuguesa.
+
+Tema Final: Fado"
+90,Qual Foi o jogo vencedor do GOTY em 2020?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,"O tema desta pergunta está relacionado com jogos eletrónicos, especificamente com a atribuição de prémios a jogos.
+
+Tema Final: Videojogos"

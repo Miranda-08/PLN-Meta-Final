@@ -1,0 +1,92 @@
+indice,pergunta,real,previsto,erro_de_formato?,temas_encontrados,resposta_bruta
+0,Qual é o nome da competição que reúne clubes campeões continentais da Europa em futebol feminino?,Futebol,Futebol,nenhum_erro_formato,Futebol,Futebol
+1,Qual é o principal elemento químico que compõe 65% do corpo humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,Corpo Humano e Anatomia
+2,Qual país asiático detém o maior número de cidades classificadas como Património Mundial da UNESCO?,Países,Países,nenhum_erro_formato,Países,Países
+3,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Cinema,Cinema,nenhum_erro_formato,Cinema,Cinema
+4,Qual é a casta tinta mais emblemática do Douro?,Vinhos,INVÁLIDO,nenhum_tema,,Casta Tinta
+5,Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,Jogos Olímpicos
+6,Qual o país que sediou o primeiro Campeonato Mundial de basquetebol?,Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,Basquetebol
+7,Qual a cidade que alberga a maior arena de basquetebol do mundo (capacidade em lugares sentados)?,Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,Basquetebol
+8,Que vulnerabilidade ocorre quando um modelo absorve e executa instruções maliciosas contidas em documentos externos de terceiros?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+9,Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,Tradições Académicas de Coimbra,Tradições e festas,nenhum_erro_formato,Tradições e festas,Tradições e festas
+10,Que movimento artístico foi fundado por Pablo Picasso e Georges Braque?,Pintura,Cinema,nenhum_erro_formato,Cinema,Cinema
+11,Quais são as marcas de raquetes de ténis mais vendidas em Portugal?,Ténis,Ténis,nenhum_erro_formato,Ténis,Ténis
+12,Qual foi o primeiro tratado comercial assinado entre Portugal e Inglaterra no século XVIII?,História de Portugal,INVÁLIDO,nenhum_tema,,Tratados de Sevilha
+13,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Cinema,Cinema,nenhum_erro_formato,Cinema,Cinema
+14,Qual é o país mais extenso da América do Sul?,Geografia do Brasil,Países,nenhum_erro_formato,Países,Países
+15,Que artista pintou o teto da Capela Sistina?,Pintura,Pintura,nenhum_erro_formato,Pintura,Pintura
+16,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,História de Portugal
+17,Qual o único país não europeu a ganhar o EuroBasket?,Basquetebol,Países,nenhum_erro_formato,Países,Países
+18,Qual é o país de língua nativa não inglesa com maior proficiência em inglês?,Países,Países,nenhum_erro_formato,Países,Países
+19,"De acordo com John Locke, qual é o principal papel do governo?",Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+20,Qual o piloto que mais corridas de Fórmula 1 venceu na história da categoria?,F1,F1,nenhum_erro_formato,F1,F1
+21,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Futebol,Futebol,nenhum_erro_formato,Futebol,Futebol
+22,Qual é o método socrático na filosofia?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+23,Qual é o maior rio que desagua em Portugal?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,Geografia de Portugal
+24,"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",Tradições e festas,Cinema,nenhum_erro_formato,Cinema,Cinema
+25,De onde provém a maior parte do hidrogénio para aplicações em células de combustível?,Motorizações e Energia Automóvel,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+26,Qual é o combustível fóssil mais poluente?,Motorizações e Energia Automóvel,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+27,Qual é o sistema responsável pela proteção do corpo contra ameaças externas?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,Corpo Humano e Anatomia
+28,Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+29,"Em relação à religiosidade, o que eram os antigos gregos?",Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,Mitologia Grega
+30,Qual o jogador que venceu mais títulos oficiais individuais?,Futebol,Basquetebol,nenhum_erro_formato,Basquetebol,Basquetebol
+31,"Que prato típico português combina crustáceos, bivalves e um cereal branco cozidos num caldo de tomate?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+32,"Em que século foi escrito ""Cândido ou o Otimismo"" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?",Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+33,"Que prato redondo de origem italiana é feito com massa, molho de tomate e queijo derretido por cima?",Gastronomia,INVÁLIDO,nenhum_tema,,Pizza
+34,Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+35,Qual jogador conquistou o US Open em 2022?,Ténis,Ténis,nenhum_erro_formato,Ténis,Ténis
+36,Qual casta autóctone define o caráter fresco e ligeiramente espumante do Vinho Verde?,Vinhos,INVÁLIDO,nenhum_tema,,Casta Autóctone
+37,Qual substancia dá cor à pele?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,Corpo Humano e Anatomia
+38,Quem foi o primeiro Rei de Portugal?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,História de Portugal
+39,Quem foi o rei que restaurou a independência de Portugal em 1640?,História de Portugal,História de Portugal,nenhum_erro_formato,História de Portugal,História de Portugal
+40,Em que período do ano letivo se realiza a Festa das Latas?,Tradições Académicas de Coimbra,INVÁLIDO,nenhum_tema,,Festa das Latas
+41,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,Geografia de Portugal
+42,Qual é a principal diferença entre teologia natural e teologia revelada?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+43,O que é a injeção de SQL?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+44,Onde se localiza o coração do camarão?,Animais,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,Corpo Humano e Anatomia
+45,Qual foi a famosa confusão na cerimônia do Óscar de 2017?,Cinema,Cinema,nenhum_erro_formato,Cinema,Cinema
+46,Quais são os países que fazem fronteira com o Brasil?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,Geografia do Brasil
+47,Existem quantos pilotos no grid da Fórmula 1 em 2026?,F1,F1,nenhum_erro_formato,F1,F1
+48,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,Videojogos
+49,"Qual é o realizador do filme ""Cidadão Kane""?",Cinema,Cinema,nenhum_erro_formato,Cinema,Cinema
+50,Qual é o primeiro console de videojogos?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,Videojogos
+51,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,Jogos Olímpicos
+52,O que os Titãs têm a ver com os deuses gregos?,Mitologia Grega,Mitologia Grega,nenhum_erro_formato,Mitologia Grega,Mitologia Grega
+53,Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,Ténis,Futebol,nenhum_erro_formato,Futebol,Futebol
+54,Qual é o país com maior utilização de LLMs?,Países,Países,nenhum_erro_formato,Países,Países
+55,Qual foi a data da estreia de Cristiano Ronaldo pela seleção portuguesa?,Futebol,Futebol,nenhum_erro_formato,Futebol,Futebol
+56,Em que mês começa normalmente a vindima no Douro?,Vinhos,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+57,Qual é o lema dos Jogos Olímpicos?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,Jogos Olímpicos
+58,Em que país nasceu Sandro Botticelli?,Pintura,INVÁLIDO,nenhum_tema,,Itália
+59,Qual é o festival das lanternas no Vietname?,Tradições e festas,Ténis,nenhum_erro_formato,Ténis,Ténis
+60,O que é o DNS Cache Poisoning?,Cibersegurança,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+61,Quem foi o herói que matou a Medusa no mito da transformação?,Mitologia Grega,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+62,Qual país da Europa é o maior produtor de azeite na região mediterrânea?,Países,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+63,"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",Vinhos,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+64,Em Filosofia o que seria Transubstanciação?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+65,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Motorizações e Energia Automóvel,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+66,Qual é o trajeto tradicional do Cortejo da Queima das Fitas?,Tradições Académicas de Coimbra,Tradições e festas,nenhum_erro_formato,Tradições e festas,Tradições e festas
+67,Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+68,Qual é o ponto mais alto de Portugal Continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,Geografia de Portugal
+69,"Que doce conventual do Sul de Portugal é confecionado com amêndoa e claras, assado até obter uma cor dourada?",Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+70,O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,Gastronomia,Gastronomia,nenhum_erro_formato,Gastronomia,Gastronomia
+71,Diga uma via que São Tomás de Aquino usou para provar que Deus existe?,Teologia e Filosofia,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+72,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pintura,Pintura,nenhum_erro_formato,Pintura,Pintura
+73,Qual o animal mais conhecido como mamífero sem dentes?,Animais,Animais,nenhum_erro_formato,Animais,Animais
+74,Qual foi o primeiro português a conquistar uma medalha de ouro olímpica?,Jogos Olímpicos,Jogos Olímpicos,nenhum_erro_formato,Jogos Olímpicos,Jogos Olímpicos
+75,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Mitologia Grega,Filosofia,nenhum_erro_formato,Filosofia,Filosofia
+76,Qual é a posição do Brasil no ranking da população mundial?,Geografia do Brasil,Países,nenhum_erro_formato,Países,Países
+77,Qual o animal com impressões digitais mais semelhantes às dos humanos?,Animais,Animais,nenhum_erro_formato,Animais,Animais
+78,"Como se chama a missa celebrada à meia-noite do dia 25 de dezembro, em Portugal?",Tradições e festas,Tradições e festas,nenhum_erro_formato,Tradições e festas,Tradições e festas
+79,Quantos pares de costelas possui habitualmente o ser humano?,Corpo Humano e Anatomia,Corpo Humano e Anatomia,nenhum_erro_formato,Corpo Humano e Anatomia,Corpo Humano e Anatomia
+80,Qual o campeão do Open de França de 2023?,Ténis,Basquetebol,nenhum_erro_formato,Basquetebol,Basquetebol
+81,Quem celebra o Dia de Muharram com procissões e luto em várias cidades do Irão?,Tradições e festas,INVÁLIDO,nenhum_tema,,Zoroastrismo
+82,Qual é o ponto mais a oeste de Portugal continental?,Geografia de Portugal,Geografia de Portugal,nenhum_erro_formato,Geografia de Portugal,Geografia de Portugal
+83,O que faz um NPC em videojogos?,Videojogos,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+84,Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,F1,F1,nenhum_erro_formato,F1,F1
+85,Quais são os elementos necessários à combustão?,Motorizações e Energia Automóvel,Cibersegurança,nenhum_erro_formato,Cibersegurança,Cibersegurança
+86,Qual é o animal mais inteligente do mundo animal?,Animais,Animais,nenhum_erro_formato,Animais,Animais
+87,Qual é a capital do Brasil?,Geografia do Brasil,Geografia do Brasil,nenhum_erro_formato,Geografia do Brasil,Geografia do Brasil
+88,"Como se chama o famoso jogador de basquetebol que contraiu o vírus VIH e que, ainda assim, regressou para jogar ao mais alto nível?",Basquetebol,Basquetebol,nenhum_erro_formato,Basquetebol,Basquetebol
+89,Qual é o principal instrumento de cordas que acompanha os grupos no Fado de Coimbra?,Tradições Académicas de Coimbra,INVÁLIDO,nenhum_tema,,Fado de Coimbra
+90,Qual Foi o jogo vencedor do GOTY em 2020?,Videojogos,Videojogos,nenhum_erro_formato,Videojogos,Videojogos
